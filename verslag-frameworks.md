@@ -1,6 +1,6 @@
 # welke frameworks ik ga onderzoeken
 
-* astro
+* nuxt
 * 11ty  
 * React/Next
 
