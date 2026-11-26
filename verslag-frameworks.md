@@ -6,6 +6,7 @@
 
 ## Introductie
 
-Voor deze opdracht onderzoek ik welke tech-stack het beste past bij mijn portfolio. Ik verdiep me in **Astro**, omdat dit framework zich richt op performance en weinig JavaScript gebruikt.
 
-Ik onderzoek de voor- en nadelen van Astro op het gebied van User Experience (UX) en Developer Experience (DX).
+<img width="1204" height="343" alt="Schermopname (509)" src="https://github.com/user-attachments/assets/a2e1209e-347d-4b76-a69b-bc8bbab2b4ae" />
+
+**De mappenstructuur van Nuxt lijkt erg op die van SvelteKit. Beide gebruiken file-based routing. Een interessant verschil is dat Nuxt componenten automatisch importeert vanuit de components-map.**
